@@ -1,4 +1,4 @@
-# EP Energy (ep-energy)
+# EP Energy
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,35 +64,38 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-EP Energy Corporation was an independent exploration and production company engaged in the acquisition and development of unconventional onshore oil and natural gas properties in the United States. EP Energy filed for Chapter 11 bankruptcy in October 2019 and emerged in October 2020, with assets later acquired by IKAV in March 2022. The company does not maintain any public APIs, SDKs, or developer resources.
+> **No longer operating.** This company or product has shut down, been discontinued, or been deprecated. This profile is kept as a historical record and is not maintained or rated.
 
-**URL:** [Visit APIs.json URL](https://raw.githubusercontent.com/api-evangelist/ep-energy/refs/heads/main/apis.yml)
+EP Energy Corporation was an independent exploration and production company engaged in the acquisition and development of unconventional onshore oil and natural gas properties in the United States, principally in the Eagle Ford shale and the Uinta basin. The company filed for Chapter 11 bankruptcy in October 2019 and emerged in October 2020. Verdun Oil Company II LLC, an EnCap Investments portfolio company, completed its acquisition of EP Energy on 30 March 2022 for approximately $1.45 billion, with the Utah/Uinta assets divested post-closing under an FTC order. EP Energy is no longer an operating company. It never published an API, SDK, or developer program, and its corporate domain epenergy.com now redirects to the acquirer, verdunoilco.com. The unrelated hyphenated domain ep-energy.com is a GoDaddy aftermarket listing offered for sale and is not an EP Energy surface.
 
-## Scope
+**Areas:** Energy · Oil and Gas · Exploration and Production · Defunct · Acquired · Bankruptcy · Fortune 1000
 
-- **Type:** Index
-- **Position:** Provider
-- **Access:** None
+## EP Energy on APIs.io (historical record)
 
-## Tags
+Everything profiled for EP Energy is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ep-energy/](https://apis.io/providers/ep-energy/)** — or go straight to one of the APIs or properties below.
 
-- Energy, Oil and Gas, Defunct, Bankruptcy
+### Published properties
 
-## Timestamps
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-- **Created:** 2024-07-02
-- **Modified:** 2026-04-28
+#### Security (1)
 
-## APIs
+Authentication, trust centre, and vulnerability disclosure.
 
-No APIs have been documented. EP Energy does not maintain a public developer program.
+- [Moved to /providers/ep-energy/](https://apis.io/security/ep-energy/ep-energy-domain-security/)
 
-## Common Properties
+## API Evangelist rating
 
-- [Website](https://www.ep-energy.com)
+**Not rated** — this company is recorded as no longer operating, so no score is published. If it is in fact operating, say so on this repository and it will be re-profiled.
 
-## Maintainers
+## How this profile is made
 
-**FN:** Kin Lane
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-**Email:** kin@apievangelist.com
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for EP Energy: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/ep-energy/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
